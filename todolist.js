@@ -37,9 +37,3 @@ function displayTasks() {
     console.log(`${task.id}. ${status} ${task.title}`);
   });
 }
-
-addTask("Push code to GitHub");
-completeTask(2);
-removeTask(1);
-displayTasks();
-console.log("Pending tasks:", getPendingTasks());
